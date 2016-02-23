@@ -1,6 +1,6 @@
-# Topics
-*Introduce Kermit and U-boot to Nitrogen6X
-*Setup TFTP server and boot with ramdisk
+# Topics  
+* Introduce Kermit and U-boot to Nitrogen6X
+* Setup TFTP server and boot with ramdisk
 * Install kernel and rootfs to SD card & Login and configure network for Nitrogen6X
 
 # Introduce Kermit and U-boot to Nitrogen6X
@@ -13,6 +13,7 @@ Bootloader(引導裝載器)是用來載入核心檔案，並裝卸及給予信�
 SW2開關決定是否與電腦連接。
 此時開兩端的terminal，當host在boot的時候，T-kermit會因為某種原因跟著一起boot，將之清除後再重新在T-kermit上boot一次，關掉與電腦的連接，再次開啟會自動boot。
 * Questions about the topic or our lab  
+似乎是搞懂個個名詞/元件的功能後，就OK。
 
 
 # Setup TFTP server and boot with ramdisk
@@ -27,8 +28,8 @@ root是電腦中的管理員帳號，要以其身分執行安裝時指令需加s
 
 # Install kernel and rootfs to SD card & Login and configure network for Nitrogen6X
 * Introduction  
-
+以板子為主機來操作平常在電腦上的事。
 * Related parts of our lab  
 下載檔案到SD card上，用U-boot安裝到板子上，成功的話會出現登入的介面。若無法找到IP，就要另外配置設定，設定好後便可以用板子瀏覽網頁。
 * Questions about the topic or our lab  
-還是不太明白dd的用處到底是甚麼?(複製島案到SD card?)
+還是不太明白dd的用處到底是甚麼?(複製檔案到SD card?)
