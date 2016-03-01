@@ -5,7 +5,7 @@
 
 ### Cross-compiler tool chains
 * **Introduction**  
- tool chain 是指在開發過程中所需要用到的工具，包括bulitin、C library、compiler和debugger。一般compiler是在所要執行軟體的硬體上編譯，但是像ARM這種硬體無法支援編譯器的大量運算及資源，在PC上先編譯好在給ARM使用會更加快速，此種編譯成是好後使用在不同平台的編譯器就叫做Cross-compiler。
+ tool chain 是指在開發過程中所需要用到的工具，包括Binutils、C library、compiler和debugger(常用GNU Debugger)。一般compiler是在所要執行軟體的硬體上編譯，但是像ARM這種硬體無法支援編譯器的大量運算及資源，在PC上先編譯好在給ARM使用會更加快速，此種編譯成是好後使用在不同平台的編譯器就叫做Cross-compiler。
 * **Related parts of our lab**  
  安裝GCC，把lab1寫好的helloworld.c複製過來，用Cross-compiler產生可執行檔helloworld_arm，用kermit登入板子，執行後印出"您好，世界"。
 * **Questions about the topic or our lab**  
