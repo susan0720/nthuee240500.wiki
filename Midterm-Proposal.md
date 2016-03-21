@@ -14,7 +14,7 @@
    感測 (sensors)：accelerometers, camera, touch screen; 三軸加速計 攝影機 觸控螢幕   
  * software      
 1. HTML : 製作網頁。   
-2. C/python code : 接收感測資料。   
+2. C/python code : 接收感測資料並計算。   
 3. javascript : 顯示在網頁上。   
 
 ## Schematic or flow diagram of your system     
