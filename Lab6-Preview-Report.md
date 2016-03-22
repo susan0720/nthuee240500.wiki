@@ -9,7 +9,7 @@
     3.buildroot : 是一套Makefile文件和補丁程序，簡化並自動化構建一個完整的，可啟動的過程中的Linux對環境的嵌入式系統，同時採用交叉編譯，以便建立一個基於Linux開發系統上的多個目標平台。buildroot可以自動建立所需的交叉編譯工具鏈，創建一個根文件系統，編譯Linux內核圖像，並產生一個啟動加載器為目標的嵌入式系統，或者它可以執行這些步驟的任何獨立組合。例如，已安裝的交叉編譯工具鏈可以獨立使用，同時Buildroot裡面只創建根文件系統。   
 
 * **Related parts of our lab**  
- 利用Yocto來建立新的root file system。  
+ 利用Yocto Project提供的open source建立新的root file system。  
 * **Questions about the topic or our lab**   
  對git還是很不了解。 
 * **Reference**  
